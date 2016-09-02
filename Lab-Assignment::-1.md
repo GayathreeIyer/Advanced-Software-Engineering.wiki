@@ -17,7 +17,7 @@ Chat application: A user can create an account and add friends using their mobil
 
 **Question 3:**Create Wiki page. Create a wiki page for your lab assignment through Github.
 
-**Answer:**  First wiki page.
+**Answer:**  Wiki page includes links to all the answers of assignment 1.
 
 **Question 4:**Create GitHub Account. Create a repository in remote Github. Clone it to local machine. 
 
