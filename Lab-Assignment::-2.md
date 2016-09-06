@@ -9,37 +9,41 @@
    On clicking register button, page needs to transition to register page.
    On clicking login, it navigates to home page. 
 ***
-**Answer:**  [Login Page](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/loginpage.png)
+**Answer:**  
+* [Login Page](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/loginpage.png)
 
-[Login Page- Username or Password not entered](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/Login-passwordmiss.png)
+* [Login Page- Username or Password not entered](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/Login-passwordmiss.png)
 
 
 ***
 ***
 **Question 2:** Register: Should have a form to take basic information from the user. 
 ***
-**Answer:**  [Registration Page-First half](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/Reg1.png)
+**Answer:**  
+* [Registration Page-First half](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/Reg1.png)
 
-[Registration Page- Second half](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/Reg2.png)
+* [Registration Page- Second half](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/Reg2.png)
 
-[Missed filling few details in registration page](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/Reg-missed%20info.png)
+* [Missed filling few details in registration page](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/Reg-missed%20info.png)
 
-[Authentication-Wrong username or password](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/loginpagevalidate.png)
+* [Authentication-Wrong username or password](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/loginpagevalidate.png)
 
 ***
 ***
 **Question 3:** Home: Home page should use external web service to mark Start and End Points using Google Map Web Services and also display the weather details for both the places. Location should autocomplete feature for input.  
 ***
-**Answer:**  [HomePage](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/homepage.png)
+**Answer:**  
+* [HomePage](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/homepage.png)
 
-[Route and Weather](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/dirWeather.png)
+* [Route and Weather](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/dirWeather.png)
 
 ***
 ***
 **Question 4:** Code Quality: Check the quality of your code using JavaScript Code Quality Tool JSLint .
 ***
-**Answer:**  [JSLint-code quality](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/CodeQuality.png)
+**Answer:**  
+* [JSLint-code quality](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/CodeQuality.png)
 
-[Code Quality](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/CodeQuality1.png)
+* [Code Quality](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/CodeQuality1.png)
 
 
