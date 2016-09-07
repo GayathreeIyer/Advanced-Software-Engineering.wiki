@@ -44,6 +44,8 @@
 
 * [Route and Weather](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/dirWeather.png)
 
+* [Auto-Complete feature in Home Page](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/Autocomplete-feature.png)
+
 ***
 ***
 **Question 5:** Code Quality: Check the quality of your code using JavaScript Code Quality Tool JSLint .
