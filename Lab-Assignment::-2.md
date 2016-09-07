@@ -5,7 +5,14 @@
 ***
 
 
-**Question 1:** Create Wireframes and a web application with at least 3 pages: Login: Create 2 buttons login, register.
+**Question 1:** Create Wireframes. and a web application with at least 3 pages
+***
+**Answer:**  
+* [Wireframe- LoginPage](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/Wireframe-LoginPage.png)
+* [Wireframe- Registration](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/Wireframe-Registration.png)
+* [Wireframe-LoginPage](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/Wireframe-HomePage.png)
+
+**Question 2:** Login: Create 2 buttons login, register.
    On clicking register button, page needs to transition to register page.
    On clicking login, it navigates to home page. 
 ***
@@ -17,7 +24,7 @@
 
 ***
 ***
-**Question 2:** Register: Should have a form to take basic information from the user. 
+**Question 3:** Register: Should have a form to take basic information from the user. 
 ***
 **Answer:**  
 * [Registration Page-First half](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/Reg1.png)
@@ -30,7 +37,7 @@
 
 ***
 ***
-**Question 3:** Home: Home page should use external web service to mark Start and End Points using Google Map Web Services and also display the weather details for both the places. Location should autocomplete feature for input.  
+**Question 4:** Home: Home page should use external web service to mark Start and End Points using Google Map Web Services and also display the weather details for both the places. Location should autocomplete feature for input.  
 ***
 **Answer:**  
 * [HomePage](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/homepage.png)
@@ -39,7 +46,7 @@
 
 ***
 ***
-**Question 4:** Code Quality: Check the quality of your code using JavaScript Code Quality Tool JSLint .
+**Question 5:** Code Quality: Check the quality of your code using JavaScript Code Quality Tool JSLint .
 ***
 **Answer:**  
 * [JSLint-code quality](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/CodeQuality.png)
