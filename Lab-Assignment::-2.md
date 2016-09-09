@@ -11,7 +11,9 @@
 * [Wireframe- LoginPage](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/Wireframe-LoginPage.png)
 ![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/Wireframe-LoginPage.png)
 * [Wireframe- Registration](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/Wireframe-Registration.png)
+![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/Wireframe-Registration.png)
 * [Wireframe-LoginPage](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/Wireframe-HomePage.png)
+![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/Wireframe-HomePage.png)
 
 **Question 2:** Login: Create 2 buttons login, register.
    On clicking register button, page needs to transition to register page.
@@ -19,8 +21,10 @@
 ***
 **Answer:**  
 * [Login Page](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/loginpage.png)
+![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/loginpage.png)
 
 * [Login Page- Username or Password not entered](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/Login-passwordmiss.png)
+![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/Login-passwordmiss.png)
 
 
 ***
@@ -29,12 +33,16 @@
 ***
 **Answer:**  
 * [Registration Page-First half](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/Reg1.png)
+![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/Reg1.png)
 
 * [Registration Page- Second half](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/Reg2.png)
+![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/Reg2.png)
 
 * [Missed filling few details in registration page](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/Reg-missed%20info.png)
+![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/Reg-missed%20info.png)
 
 * [Authentication-Wrong username or password](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/loginpagevalidate.png)
+![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/loginpagevalidate.png)
 
 ***
 ***
@@ -42,10 +50,11 @@
 ***
 **Answer:**  
 * [HomePage](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/homepage.png)
+![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/homepage.png)
 
 * [Route and Weather](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/dirWeather.png)
+![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/dirWeather.png)
 
-* [Auto-Complete feature in Home Page](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/Autocomplete-feature.png)
 
 ***
 ***
@@ -53,6 +62,8 @@
 ***
 **Answer:**  
 * [JSLint-code quality](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/CodeQuality.png)
+![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/CodeQuality.png)
 
 * [Code Quality](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/CodeQuality1.png)
+![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/CodeQuality1.png)
 
