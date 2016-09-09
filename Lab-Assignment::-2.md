@@ -12,7 +12,7 @@
 ![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/Wireframe-LoginPage.png)
 * [Wireframe- Registration](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/Wireframe-Registration.png)
 ![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/Wireframe-Registration.png)
-* [Wireframe-LoginPage](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/Wireframe-HomePage.png)
+* [Wireframe-HomePage](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/Wireframe-HomePage.png)
 ![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/Wireframe-HomePage.png)
 
 **Question 2:** Login: Create 2 buttons login, register.
