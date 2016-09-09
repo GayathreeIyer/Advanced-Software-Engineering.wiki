@@ -9,6 +9,7 @@
 ***
 **Answer:**  
 * [Wireframe- LoginPage](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/Wireframe-LoginPage.png)
+![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/Wireframe-LoginPage.png)
 * [Wireframe- Registration](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/Wireframe-Registration.png)
 * [Wireframe-LoginPage](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/Wireframe-HomePage.png)
 
@@ -55,5 +56,3 @@
 
 * [Code Quality](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/CodeQuality1.png)
 
-**Screenshot**
-![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab2/Documentation/Jslint.png)
