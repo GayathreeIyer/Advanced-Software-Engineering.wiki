@@ -38,7 +38,9 @@
 ***
 **Answer:**  
 --> User Will speak the mentioned phrase.
+
 --> If the user is successful in recording the correct phrase, User can proceed to determine the sentiment of that particular speech using Alchemy API.
+
 --> If the user records an incorrect phrase, the user will be asked to start a new test.
 *****
 * [Mashup- HomePage](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab3/Documentation/HomePage.PNG)
