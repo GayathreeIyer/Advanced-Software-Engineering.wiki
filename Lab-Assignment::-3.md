@@ -8,7 +8,7 @@
 **Question 1:** Create Login to your application using Social login by using any of the OAuth 2.0 Service from Social Networking Service Providers like (Facebook, Google, LinkedIn, Yahoo, Twitter, Instagram, etc.) 
 ***
 **Answer:**  
-Login with google+ signup- Oauth2.0
+--> Login with google+ signup- Oauth2.0
 * [LoginPage](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab3/Documentation/Loginpage.PNG)
 ![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab3/Documentation/Loginpage.PNG)
 
