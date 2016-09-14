@@ -77,7 +77,7 @@
 ****
 * [Another negative sentiment](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab3/Documentation/Negative2.PNG)
 ![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab3/Documentation/Negative2.PNG)
-***
+
 ***
 
 **Question 3:** Application should have good UI/UX. Design a good UI using a wireframe tool.   
@@ -101,7 +101,9 @@
 ![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab3/Documentation/WrongPhrase-Wireframe.PNG)
 ***
 ***
+
 **Question 4:** Code validation using JSLint 
+
 ***
 **Answer:**  
 * [Code validation](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab3/Documentation/JSLint.PNG)
