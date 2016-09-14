@@ -33,14 +33,6 @@
 ![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab3/Documentation/Oauth-googleSignin.PNG)
 
 *****
-* [Registration-part1](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab3/Documentation/Registration-part1.PNG)
-![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab3/Documentation/Registration-part1.PNG)
-
-****
-* [Registration- part2](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab3/Documentation/Registration-part2.PNG)
-![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab3/Documentation/Registration-part2.PNG)
-
-*****
 *****
 **Question 2:** Create a Mashup application using at least Two Web Services (refer to the web services from the following link). One of them should be from the list of knowledge services. 
 ***
