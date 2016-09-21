@@ -24,11 +24,12 @@
 
 *****
 
-##### **AVD-1 Emulator- Screenshots**
+## **AVD-1 Emulator- Screenshots**
 
 --> Android splash screen before the application opens.
 
 [Android](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab4/Documentation/Android.PNG)
+
 ![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab4/Documentation/Android.PNG)
 
 *****
@@ -97,7 +98,7 @@
 ![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab4/Documentation/geographic.PNG)
 
 *****
-##### **Samsung- SM- J320A- Screenshots.** 
+## **Samsung- SM- J320A- Screenshots.** 
 
 --> Wikipedia symbol in my Samsung android phone.
 
