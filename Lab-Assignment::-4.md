@@ -5,9 +5,9 @@
 ***
 
 
-**Question 1:** Create an Android App that uses any API of choice. The app must have a login page and on successful login it must take the user to the web service interaction page. 
+## **Question 1:** Create an Android App that uses any API of choice. The app must have a login page and on successful login it must take the user to the web service interaction page. 
 ***
-**Answer:**  
+## **Answer:**  
 ## --> Building the application in Android Studio.
 
 [App- Building](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab4/Documentation/Building.PNG)
