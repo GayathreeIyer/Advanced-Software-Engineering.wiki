@@ -69,7 +69,7 @@
 ***
 ## **Answer:**  
 
-## --> Main Page: I have kept the application name as 'Find Fashion'. User will enter the city name and the cloth item they want to buy. They will receive a list of Boutiques from where they can chose one. Then using U-Classify **GenderAnalyzer API** the user can determine how many portion of males and females have already searched for this cloth item.
+## --> Main Page: I have kept the application name as 'Find Fashion'. User will enter the city name and the cloth item they want to buy. They will receive a list of Boutiques from where they can chose one. Then using U-Classify **GenderAnalyzer API** the user can determine how many portion of males and females have already searched for this cloth item. In the 3rd assignment i had used: Speech to text API and Alchemy API. I using 2 different API this time.
 
 [Main Page-- FindFashion](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab5/Documentation/mainnpage.png)
 
