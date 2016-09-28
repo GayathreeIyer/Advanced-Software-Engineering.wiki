@@ -227,11 +227,13 @@
         **Expected Outcome:**Successful Login
         **Result:**Pass
 
+
 2.	**Test Case:**Registration by new user
         **DEscription:**The user should register with a new username and password. Then, user should be able to login
                         with that credentials.                               
         **Expected Outcome:**Successful Registration
         **Result:**Pass
+
 
 3.	**Test Case:**Confirm Password
         **DEscription:**Confirm password should match earlier entered password in registration page. Then only user is 
