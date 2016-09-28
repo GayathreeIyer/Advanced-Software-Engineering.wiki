@@ -76,7 +76,7 @@
 ![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab5/Documentation/mainnpage.png)
 
 *****
-**1st Example**
+****1st Example****
 
 ## --> If user enters the boutique location as Kansas city and the cloth item as 'Tshirts', user can receive a list of Tshirt boutiques in Kansas city.
 
