@@ -223,23 +223,35 @@
 ## --> **3 unit test cases**. 
 
 1.	**Test Case:**Successful User Authentication 
+
         **DEscription:**The user should login with correct username and password.
+
         **Expected Outcome:**Successful Login
+
         **Result:**Pass
+
 
 
 2.	**Test Case:**Registration by new user
+
         **DEscription:**The user should register with a new username and password. Then, user should be able to login
-                        with that credentials.                               
+                        with that credentials.   
+                            
         **Expected Outcome:**Successful Registration
+
         **Result:**Pass
+
 
 
 3.	**Test Case:**Confirm Password
-        **DEscription:**Confirm password should match earlier entered password in registration page. Then only user is 
-                        allowed to proceed.                               
+
+        **Description:**Confirm password should match earlier entered password in registration page. Then only user is 
+                        allowed to proceed.    
+                           
         **Expected Outcome:**Successful Registration
+
         **Result:**Pass
+
 
 *****
 *****
