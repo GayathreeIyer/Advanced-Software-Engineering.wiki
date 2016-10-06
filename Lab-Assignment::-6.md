@@ -55,7 +55,7 @@ After Signup, show an Activity named “Home” which has a Map with Custom Mark
 ![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab6/Documentation/FilledSignup.png)
 
 *****
-
+##Camera
 ## --> User can select photo from camera or gallery.
 
 [Select Photo](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab6/Documentation/SelectPhoto.png)
@@ -92,6 +92,45 @@ After Signup, show an Activity named “Home” which has a Map with Custom Mark
 [Zoom Map](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab6/Documentation/Map2.png)
 
 ![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab6/Documentation/Map2.png)
+*****
+
+##Gallery
+## --> User can select photo from gallery.
+
+[Select photo ](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab6/Documentation/Select.png)
+
+![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab6/Documentation/Select.png)
+
+*****
+
+## --> When user selects gallery, user can select any picture from gallery.
+
+[Gallery](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab6/Documentation/Gallery.png)
+
+![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab6/Documentation/Gallery.png)
+
+*****
+
+##--> After user selects a photo (a photo from downloads section of gallery), that photo is visible in the signup page.
+
+[Gallery photo in Signup page](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab6/Documentation/GallerySignup.png)
+
+![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab6/Documentation/GallerySignup.png)
+
+*****
+## --> When user taps on SignUp Button, The user will be able to see his location along with his gallery picture.
+
+[Map with gallery image](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab6/Documentation/GalleryMap1.png)
+
+![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab6/Documentation/GalleryMap1.png)
+
+*****
+
+## --> Zooming the map
+
+[zoom map](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab6/Documentation/GalleryMap2.png)
+
+![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab6/Documentation/GalleryMap2.png)
 *****
 
 ****
