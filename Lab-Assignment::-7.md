@@ -5,30 +5,46 @@
 ***
 
 
-## **Question 1:** Use at least one cordova plugin related to your project. 
+## **Question 1:** Use at least one cordova plugin. 
 ***
 ## **Answer:**  
 
 ## --> Cordova Plugin - Splashscreen plugin
 
+[Cordova plugin SplashScreen](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab7/Documentation/addPlugin.PNG)
 
-![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab5/Documentation/run1.PNG)
+![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab7/Documentation/addPlugin.PNG)
 
 *****
 
-## --> Build Successful and Launching application.
+## --> Delay : Time for which the splash screen should stay ie. time duration after which the index page should appear.
 
-[Building and launching](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab5/Documentation/run2.PNG)
+[Delay](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab7/Documentation/delay.PNG)
 
-![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab5/Documentation/run2.PNG)
+![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab7/Documentation/delay.PNG)
+
+*****
+
+## --> Show function of Splashscreen.
+
+[Show](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab7/Documentation/show.PNG)
+
+![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab7/Documentation/show.PNG)
+
+*****
+## --> Splashscreen- cordova plugin.
+
+[Splash Screen](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab7/Documentation/splashscreen.png)
+
+![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab7/Documentation/splashscreen.png)
 
 *****
 
 ## --> Index page created using Ionic Framework.
 
-[Index Page](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab5/Documentation/splash.png)
+[Index Page](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab7/Documentation/index.PNG)
 
-![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab5/Documentation/splash.png)
+![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab7/Documentation/index.PNG)
 
 *****
 
@@ -62,10 +78,6 @@
 
 *****
 
-## **Question 2:**  Home page should have a Mashup using at least Two Web Services (refer to the web services from the following link). One of them should be from the list of knowledge services and they should be different from the two services you used in your Lab 3 assignment. 
-***
-## **Answer:**  
-
 ## --> Main Page: I have kept the application name as 'Find Fashion'. User will enter the city name and the cloth item they want to buy. They will receive a list of Boutiques from where they can chose one. Then using U-Classify **GenderAnalyzer API** the user can determine how many portion of males and females have already searched for this cloth item. In the 3rd assignment i had used: Speech to text API and Alchemy API. I using 2 different API this time.
 
 [Main Page-- FindFashion](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab5/Documentation/mainnpage.png)
@@ -73,47 +85,6 @@
 ![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab5/Documentation/mainnpage.png)
 
 *****
-##**1st Example**
-
-## --> If user enters the boutique location as Kansas city and the cloth item as 'Tshirts', user can receive a list of Tshirt boutiques in Kansas city.
-
-[Kansas City- Tshirt](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab5/Documentation/tshirtlist.png)
-
-![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab5/Documentation/tshirtlist.png)
-
-*****
-
-## --> Now, using U-Classify Gender Analyzer API, user can determine how many males and females have already searched for tshirts.
-
-[GenderAnalyzer](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab5/Documentation/tshirtmf.png)
-
-![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab5/Documentation/tshirtmf.png)
-
-*****
-
-##**2nd Example**
-
-## --> If user enters the boutique location as Houston and the cloth item as 'Tops',
-
-[Houston- Tops](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab5/Documentation/tops.png)
-
-![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab5/Documentation/tops.png)
-
-*****
-
-## --> User can receive a list of Tops boutiques in Houston. 
-[List of Boutiques](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab5/Documentation/topslist.png)
-
-![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab5/Documentation/topslist.png)
-*****
-
-## -->  Now, using U-Classify Gender Analyzer API, user can determine how many males and females have already searched for Tops.
-[GenderAnalyzer](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab5/Documentation/topsmf.png)
-
-![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab5/Documentation/topsmf.png)
-*****
-
-##**3rd Example**
 
 ## --> If user enters the boutique location as Virginia and the cloth item as 'Shirts',
 
@@ -137,118 +108,34 @@
 *****
 
 *****
-## **Question 3:**   Design a good UI using a wireframe tool.  
+## **Question 2:**   Use Yslow to analyse the performance of all your htmls.  
 ***
 ## **Answer:**  
 
-# **WIREFRAMES** 
+# **YSLOW** 
 
-## --> Index Page- Wireframe
+## --> Index Page- YSLOW
 
-[Index page -Wireframe](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab5/Documentation/Index-Wireframe.jpg)
+[YSLOW- Index page](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab7/Documentation/yslow-index.PNG)
 
-![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab5/Documentation/Index-Wireframe.jpg)
-
-*****
-
-## --> Login Page- Wireframe
-
-[Login page- Wireframe](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab5/Documentation/Login-Wireframe.jpg)
-
-![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab5/Documentation/Login-Wireframe.jpg)
+![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab7/Documentation/yslow-index.PNG)
 
 *****
 
-## --> Registration Page- Wireframe 
+## --> Login Page- YSLOW
 
-[Registration page -Wireframe](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab5/Documentation/Signup-Wireframe.jpg)
+[YSLOW- Login page](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab7/Documentation/yslow-login.PNG)
 
-![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab5/Documentation/Signup-Wireframe.jpg)
-
-*****
-
-## --> MainPage -Wireframe
-
-[Main page-Wireframe](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab5/Documentation/Main-Wireframe.jpg)
-
-![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab5/Documentation/Main-Wireframe.jpg)
+![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab7/Documentation/yslow-login.PNG)
 
 *****
 
-## --> Detailed Main Page -Wireframe
+## --> Registration Page- YSLOW
 
-[Detailed Main Page -Wireframe](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab5/Documentation/Detail-Wireframe.jpg)
+[YSLOW- Signup Page](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab7/Documentation/yslow-signup.PNG)
 
-![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab5/Documentation/Detail-Wireframe.jpg)
-
-*****
-
-## **Question 4:**  Write at least 3 unit test cases related to your application. 
-***
-## **Answer:**  
-
-## --> Unit Testing
-
-[Unit Test](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab5/Documentation/UnitTest.PNG)
-
-![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab5/Documentation/UnitTest.PNG)
-*****
-
-## --> PhantomJs
-
-[PhantonJs](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab5/Documentation/phantom.PNG)
-
-![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab5/Documentation/phantom.PNG)
-*****
-
-## -->Karma init
-
-[Karma init](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab5/Documentation/karmaInit.PNG)
-
-![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab5/Documentation/karmaInit.PNG)
+![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab7/Documentation/yslow-signup.PNG)
 
 *****
-
-## --> Karma config
-
-[Karma config](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab5/Documentation/Karmaconfig.PNG)
-
-![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab5/Documentation/Karmaconfig.PNG)
-
-*****
-
-## --> **3 unit test cases**. 
-
-1.	**Test Case:**Successful User Authentication 
-
-        **DEscription:**The user should login with correct username and password.
-
-        **Expected Outcome:**Successful Login
-
-        **Result:**Pass
-
-
-
-2.	**Test Case:**Registration by new user
-
-        **DEscription:**The user should register with a new username and password. Then, user should be able to login
-                        with that credentials.   
-                            
-        **Expected Outcome:**Successful Registration
-
-        **Result:**Pass
-
-
-
-3.	**Test Case:**Confirm Password
-
-        **Description:**Confirm password should match earlier entered password in registration page. Then only user is 
-                        allowed to proceed.    
-                           
-        **Expected Outcome:**Successful Registration
-
-        **Result:**Pass
-
-
-*****
+****
 *****
