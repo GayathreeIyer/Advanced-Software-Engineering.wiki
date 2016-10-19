@@ -14,9 +14,9 @@
 2)Calculation of Fat, Protein, Carbs with input - calorie.
 The third page includes the mashup of these 2 rest services- Json data of both rest services. 
 
-[MainPage](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab8/Documentation/mainpage.PNG)
+[MainPage](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab8/Documentation/Main.PNG)
 
-![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab8/Documentation/mainpage.PNG)
+![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab8/Documentation/Main.PNG)
 *****
 
 ## --> Calculation of amount of calorie in the body. Input to this formula is weight, height and age of that person.
@@ -43,9 +43,9 @@ The third page includes the mashup of these 2 rest services- Json data of both r
 
 ## --> Mashup.
 
-[Mashup](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab8/Documentation/mainpage.PNG)
+[Mashup](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab8/Documentation/Main.PNG)
 
-![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab8/Documentation/mainpage.PNG)
+![](https://github.com/GayathreeIyer/Advanced-Software-Engineering/blob/master/Lab8/Documentation/Main.PNG)
 
 *****
 
