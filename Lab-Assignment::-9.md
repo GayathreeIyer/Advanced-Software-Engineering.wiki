@@ -5,7 +5,7 @@
 ***
 
 
-## **Question 1:** 1.	Create a Private REST service that is Mashup of at least two public REST services. Use this private web service in your web/mobile/hybrid application.
+## **Question 1:** Create a Private REST service that is Mashup of at least two public REST services. Use this private web service in your web/mobile/hybrid application.
 ***
 ## **Answer:**  
 
